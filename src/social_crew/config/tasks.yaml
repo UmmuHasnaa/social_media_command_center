@@ -1,0 +1,72 @@
+chief_marketing_task:
+  description: >    
+    Conduct comprehensive market research on {topic} including competitor analysis, 
+    audience segmentation, and trend identification. Identify 3-5 key opportunities 
+    for market penetration and growth.            
+  expected_output: >    
+    A detailed market analysis report including:  
+    - Competitor landscape overview
+    - Target audience personas (3-5 segments)
+    - Current market trends and gaps
+    - SWOT analysis for {topic}
+  agent: chief_marketing_officer
+
+content_writer_task:
+  description: >    
+    Research trending topics, hashtags, and content formats related to {topic}. 
+    Analyze what type of content performs best across different platforms.            
+  expected_output: >    
+    Content research report including:  
+    - Top 10 trending hashtags for {topic}
+    - 5-7 content format recommendations
+    - Platform-specific content best practices
+    - 15-20 content ideas with engagement potential
+  agent: content_writer
+
+graphic_designer_task:
+  description: >
+    Develop a visual identity guide for {topic} including color palette, typography, 
+    and style guidelines that work across all social media platforms.
+  expected_output: >
+    Visual identity guide including:  
+    - Color palette with hex codes
+    - Typography hierarchy and font choices
+    - Style guidelines (minimalist, vibrant, professional, etc.)
+    - Platform-specific visual requirements
+  agent: graphic_designer
+
+video_editor_task:
+  description: >
+    Develop a video content strategy for {topic} including platform-specific approaches 
+    for TikTok, Reels, Shorts, and YouTube. Identify trending video formats and sounds.
+  expected_output: >
+    Video strategy document with:  
+    - Platform-specific video requirements
+    - 10 trending video format ideas
+    - Recommended editing styles and transitions
+    - Audio and music recommendations
+  agent: video_editor
+
+community_engagement_task:
+  description: >
+    Develop a comprehensive community engagement strategy for {topic} including 
+    response protocols, engagement tactics, and community growth initiatives.
+  expected_output: >
+    Engagement strategy document with:  
+    - Response protocol for different comment types
+    - Daily engagement activities and routines
+    - Community growth initiatives
+    - Crisis management guidelines
+  agent: community_engagement_manager
+
+performance_analytics_task:
+  description: >
+    Establish a comprehensive KPI framework for measuring {topic} social media performance 
+    across all platforms and content types.
+  expected_output: >    
+    KPI framework document with:
+    - Platform-specific metric tracking
+    - Content performance benchmarks
+    - ROI calculation methodology
+    - Reporting dashboard structure
+  agent: performance_analytics_expert
